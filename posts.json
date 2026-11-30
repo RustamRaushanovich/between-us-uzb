@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "image": "images/01_nov30_dec1.jpg",
+    "title": "Xayr, kuz! Salom, dekabr!",
+    "caption": "Bugun noyabr oyining va kuz faslining so‘nggi kuni… 🍂\nErtaga esa qish va yilning eng so‘nggi, eng sehrli oyi — dekabr boshlanadi. ❄️\n\nO‘tayotgan har bir fasl bizga xotiralar qoldiradi, yangisi esa yangi orzular olib keladi. Kuzni iliqlik bilan kuzatib, qishni birga qarshi olaylik. 🤍",
+    "hashtags": "#BetweenUs #Noyabr #Dekabr #Kuz #Qish"
+  },
+  {
+    "id": 2,
+    "image": "images/02_first_snow_window.jpg",
+    "title": "Deraza ortidagi ilk qor",
+    "caption": "Tashqarida ilk qor uchqunlari yog‘a boshlaganda, uydagi issiq choy va yaqiningning tabassumi yanada qadrli bo‘lib ketadi. ☕️❄️\n\nQish sovuq bo‘lishi mumkin, lekin birga bo‘lgan qalblar doim iliq.",
+    "hashtags": "#BetweenUs #IlkQor #Qish #Shinamlik"
+  },
+  {
+    "id": 3,
+    "image": "images/03_snowy_walk.jpg",
+    "title": "Qorli oqshom sayri",
+    "caption": "Qor bilan qoplangan sokin ko‘chalar, fonarlar nuri va qo‘lingni mahkam tutgan inson… ✨\n\nBa’zan baxt — shunchaki yonma-yon hech qayerga shoshilmay yurishdir. 🤍",
+    "hashtags": "#BetweenUs #QishOqshomi #Sayr #Baxt"
+  },
+  {
+    "id": 4,
+    "image": "images/04_snowman_joy.jpg",
+    "title": "Ilk qor quvonchi",
+    "caption": "Qish kelishi bilan ichimizdagi bolalik ham uyg‘onadi. ⛄️❄️\n\nYoshingiz nechada bo‘lishidan qat’i nazar, birinchi qorda quvonishdan va kichik mo‘jizalar yaratishdan to‘xtamang!",
+    "hashtags": "#BetweenUs #Qorbobo #QishQuvonchi #Dekabr"
+  },
+  {
+    "id": 5,
+    "image": "images/05_december_fireplace.jpg",
+    "title": "Dekabrning birinchi oqshomi",
+    "caption": "Kalendarda 1-dekabr. 🗓✨\nYilning so‘nggi oyi tinchlik, mehr va xonadoningizga iliqlik olib kelsin. Bugun o‘zingizga va yaqinlaringizga vaqt ajrating. 🤍",
+    "hashtags": "#BetweenUs #1Dekabr #QishFasl #IliqOqshom"
+  },
+  {
+    "id": 6,
+    "image": "images/06_starry_winter_night.jpg",
+    "title": "Yilning so‘nggi oyi ostonasida",
+    "caption": "Yulduzli qish osmoniga qarab, yilning so‘nggi oyidan nimalarni kutayapsiz? 🌌❄️\n\nO‘tgan oylardagi barcha saboqlar uchun rahmat aytib, dekabrni yangi umidlar bilan kutib olaylik.",
+    "hashtags": "#BetweenUs #Dekabr #YangiUmidlar #QishTuni"
+  },
+  {
+    "id": 7,
+    "image": "images/07_ice_skating.jpg",
+    "title": "Muz ustidagi kulgu",
+    "caption": "Muz ustida muvozanatni ushlash qiyin bo‘lsa ham, yoningda qo‘lingdan tutib turgan inson bo‘lsa, hech narsadan qo‘rqmaysan. ⛸✨\n\nQishki sarguzashtlar boshlandi!",
+    "hashtags": "#BetweenUs #Konki #QishkiSarguzasht #Dekabr"
+  },
+  {
+    "id": 8,
+    "image": "images/08_winter_cafe.jpg",
+    "title": "Qishki shinam kafe",
+    "caption": "Tashqarida qor, ichkarida esa yangi pishgan kruassanlar va issiq shokolad hidi… 🥐☕️\n\nQishning eng yoqimli lahzalari aynan shunday kichik uchrashuvlarda yashirin.",
+    "hashtags": "#BetweenUs #QishkiKafe #IssiqShokolad #Kundalik"
+  },
+  {
+    "id": 9,
+    "image": "images/09_snowy_sledding.jpg",
+    "title": "Chanada uchish zavqi",
+    "caption": "Sovuq shamol, yuzdagi tabassum va to‘xtamas kulgu! 🛷❄️\n\nQishni faqat deraza ortidan emas, uning bag‘riga chiqib his qiling!",
+    "hashtags": "#BetweenUs #Chana #QishKayfiyati #Quvonch"
+  },
+  {
+    "id": 10,
+    "image": "images/10_reading_blanket.jpg",
+    "title": "Pled ostidagi sokinlik",
+    "caption": "Qorli tunda iliq pled ostida sevimli kitobni birga o‘qishdan ortiq xotirjamlik bormi? 📖🤍\n\nBugun shovqindan biroz uzoqlashib, qalbga sokinlik bering.",
+    "hashtags": "#BetweenUs #Kitob #SokinTun #Qish"
+  },
+  {
+    "id": 11,
+    "image": "images/11_winter_market.jpg",
+    "title": "Qishki bayram yarmarkasi",
+    "caption": "Chiroqlar, archa hidi va qo‘ldagi issiq qahva… ✨☕️\n\nDekabr havosida o‘zgacha bayram ruhi kezib yuribdi. Sizda ham yangi yil kayfiyati sezilyaptimi?",
+    "hashtags": "#BetweenUs #QishkiYarmarka #DekabrKayfiyati #Bayram"
+  },
+  {
+    "id": 12,
+    "image": "images/12_december_wishes.jpg",
+    "title": "Dekabr tilaklari daftari",
+    "caption": "Yil tugashiga bir oy qoldi. ✍️✨\nAmalga oshishini istagan eng ezgu tilaklaringizni daftarga yozib qo‘ying — balki ular aynan shu dekabrda ijobat bo‘lar. 🤍",
+    "hashtags": "#BetweenUs #DekabrTilaklari #Orzular #YilYakunlari"
+  },
+  {
+    "id": 13,
+    "image": "images/13_baking_cookies.jpg",
+    "title": "Birgalikda pishirilgan shirinlik",
+    "caption": "Oshxonadagi un izlari, shirin hid va ikki kishilik kichik ijod… 🍪❄️\n\nMehr bilan tayyorlangan har bir narsa eng mazali bo‘ladi.",
+    "hashtags": "#BetweenUs #QishkiPechenye #Oshxona #Mehr"
+  }
+]
